@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Chatu_SokogardenApp</string>
+
+
+    <string name="About">
+        Welcome to our e-commerce app a simple and user friendly platform designed to make online shopping easy and accessible for everyone.
+        Users can quickly sign up to create an account ,securely sign in and browse a wide range of products with detailed descriptions and images.
+        Our seamless checkout process allows customers to pay conveniently through M-pesa.
+    </string>
+</resources>
